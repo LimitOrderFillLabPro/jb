@@ -53,6 +53,10 @@ Not included in the free demo:
 - English and Korean interface
 - macOS Apple Silicon and Windows 10+ x64 builds
 
+## Tags / Keywords
+
+crypto trading, limit orders, order book, maker orders, fill probability, queue analysis, market microstructure, trading tools, execution quality, quant trading, public market data, desktop app
+
 ## Safety boundary
 
 - No exchange API keys required
